@@ -1,7 +1,6 @@
 <script>
     import { onMount } from 'svelte';
 
-    // State yönetimi
     let secretName = '';
     let namespace = '';
     let files = [];
@@ -13,7 +12,6 @@
     let finalFullChain = '';
     let orderedCerts = [];
 
-    // Forge kütüphanesinin yüklü olup olmadığını kontrol et
     onMount(() => {
         if (typeof forge === 'undefined') {
             const script = document.createElement('script');
